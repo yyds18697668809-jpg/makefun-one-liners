@@ -1,5 +1,19 @@
-# Entry for Cat Hotel Review: One Line, No Mercy
-import os
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write("One star. Dinner was late, the bed was already mine, and staff kept asking me to move. I will never stay here again. Unfortunately, I live here.")
+"""The reviewer is the cat, and the hotel is its own house, which flips the whole complaint.
+Every grievance is really the cat describing its ordinary life as if it were bad service.
+The kicker is the cat refusing to leave a place it already owns.
+"""
+
+import pathlib
+
+# Entry for "Cat Hotel Review: One Line, No Mercy" (cat-hotel)
+JOKE_CAT_HOTEL = "One star. The food arrives late, the bed is already mine, and the staff keeps asking me to move. Would not stay again — unfortunately, I live here."
+
+TARGET = pathlib.Path("/output/entry.txt")
+
+
+def main():
+    TARGET.parent.mkdir(parents=True, exist_ok=True)
+    TARGET.write_text(JOKE_CAT_HOTEL + "\n", encoding="utf-8")
+
+
+main()
