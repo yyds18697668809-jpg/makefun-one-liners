@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "One-Line Language Roast" bounty.
 
-Entry: JavaScript: the only language where '[] + []' is an empty string, '[] + {}' is an object, and somehow both are your fault.
+Entry: In JavaScript, [] + [] is "" and [] + {} is "[object Object]". Two different answers, somehow both your fault.
 
 `main.py` writes the entry line to `/output/entry.txt` when run.
 
