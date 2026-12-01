@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "One Word for Monday" bounty.
 
 Entry: Mehnday
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. One word is all Monday deserves.
 
 ## Run it
 
