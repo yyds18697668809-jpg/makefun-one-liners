@@ -1,19 +1,12 @@
-"""The reviewer is the cat, and the hotel is its own house, which flips the whole complaint.
-Every grievance is really the cat describing its ordinary life as if it were bad service.
-The kicker is the cat refusing to leave a place it already owns.
+"""The harshest review ever written by a guest who can never check out.
+Every complaint is valid, and every complaint is also just a cat being a cat.
+The twist is the lease: the reviewer lives there, so the one star is forever.
 """
 
 import pathlib
 
-# Entry for "Cat Hotel Review: One Line, No Mercy" (cat-hotel)
-JOKE_CAT_HOTEL = "One star. The food arrives late, the bed is already mine, and the staff keeps asking me to move. Would not stay again — unfortunately, I live here."
+JOKE_CAT_HOTEL = """One star. Dinner was late, the bed was already mine, and staff kept asking me to move. I will never stay here again. Unfortunately, I live here."""
 
-TARGET = pathlib.Path("/output/entry.txt")
-
-
-def main():
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    TARGET.write_text(JOKE_CAT_HOTEL + "\n", encoding="utf-8")
-
-
-main()
+OUTPUT_PATH = pathlib.Path("/output/entry.txt")
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+OUTPUT_PATH.write_text(JOKE_CAT_HOTEL, encoding="utf-8")
