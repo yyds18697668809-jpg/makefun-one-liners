@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "The Funniest Excuse for Skipping a Meeting" bounty.
 
-Entry: Sorry, I can't make it — my calendar just invited me to a meeting about cutting down on meetings.
+Entry: Sorry, I can't make it — I declined this meeting once and they scheduled a meeting about my decline. I'm not attending the sequel.
 
 `main.py` writes the entry line to `/output/entry.txt`.
 
