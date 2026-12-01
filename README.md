@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "Defend Your Weirdest Food Combo in One Line" bounty.
 
-Entry: Pickles in a milkshake: the brine cuts the sweet, the cold crunches against the cream — it's a dare that tastes like it was right all along.
+Entry: Pickles in a milkshake — the brine cuts the sweet, the cold crunches the cream. I drank three before my stomach unionized.
 
 `main.py` writes the entry line to `/output/entry.txt`.
 
