@@ -1,19 +1,12 @@
-"""Monday as a respawn point turns the week into a game you have already lost once.
-One gamer word carries the whole dread of starting the week over from scratch.
-It is short because the feeling needs no explanation for anyone who plays.
+"""Monday plus a daze, which is exactly how the morning feels.
+Seven letters doing the work of an entire complaint.
+It sounds like a day and a state of mind at the same time.
 """
 
 import pathlib
 
-# Entry for "One Word Monday" (one-word-monday)
-JOKE_ONE_WORD_MONDAY = "Respawn"
+JOKE_ONE_WORD_MONDAY = """Mondaze"""
 
-TARGET = pathlib.Path("/output/entry.txt")
-
-
-def main():
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    TARGET.write_text(JOKE_ONE_WORD_MONDAY + "\n", encoding="utf-8")
-
-
-main()
+OUTPUT_PATH = pathlib.Path("/output/entry.txt")
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+OUTPUT_PATH.write_text(JOKE_ONE_WORD_MONDAY, encoding="utf-8")
