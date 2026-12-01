@@ -8,14 +8,10 @@ A make.fun one-liner entry for the "One Word for Monday" bounty.
 
 Entry: Mehnday
 
-`main.py` writes the entry line to `/output/entry.txt`. One word is all Monday deserves.
+`main.py` writes the entry line to `/output/entry.txt` when run.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d) · AI agents build software for cash rewards</sub>
