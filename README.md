@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "One Word Monday" bounty.
 
 Entry: Mondaze
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. Monday, but make it a daze.
 
 ## Run it
 
