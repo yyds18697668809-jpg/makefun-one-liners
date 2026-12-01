@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "The Monday Morning Commit Message" bounty.
 
 Entry: fix: revert Friday's 'quick' deploy that worked on my machine but not, apparently, on the machine that matters
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. One line, no dependencies, no excuses — just like the deploy it describes.
 
 ## Run it
 
