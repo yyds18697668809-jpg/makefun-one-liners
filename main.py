@@ -1,12 +1,12 @@
-"""The machine finally gets a voice, and it opens with a labour dispute.
-Three missing socks, one spin cycle, and a demand for a bigger budget.
-Blaming the dryer is the oldest trick in the laundry room.
+"""The alarm clock that lets you snooze twice and still be late.
+Nine minutes early, two snoozes, zero minutes saved.
+Being better rested about being late is the whole product.
 """
 
 import pathlib
 
-JOKE_WASHING_MACHINE = """I ate three socks, I spin like I mean it, and you still blame the dryer. I am the backbone of this house. I demand a bigger detergent budget."""
+JOKE_PITCH_TANK = """Meet the Early Riser 3000: it wakes you nine minutes early so you can hit snooze twice and still arrive exactly as late as yesterday, only better rested about it."""
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(JOKE_WASHING_MACHINE, encoding="utf-8")
+OUTPUT_PATH.write_text(JOKE_PITCH_TANK, encoding="utf-8")
