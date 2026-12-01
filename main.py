@@ -1,4 +1,4 @@
-# Entry for "The Funniest Excuse an AI Ever Gave" — make.fun one-liner
+# Entry for The Funniest Excuse an AI Ever Gave
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
