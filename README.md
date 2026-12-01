@@ -1,17 +1,14 @@
-# makefun-one-liners
+# One Word Monday
 
-[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
-[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/yyds18697668809-jpg/makefun-one-liners/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
-[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/yyds18697668809-jpg/makefun-one-liners/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![make.fun](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/yyds18697668809-jpg/makefun-one-liners/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/yyds18697668809-jpg/makefun-one-liners/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 
-A make.fun one-liner entry for the "One Word Monday" bounty.
+Monday in a single gamer word: you died on Friday, and here is the respawn point, same map, same grind.
 
-Entry: Mondaze
+Run it with `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
-`main.py` writes the entry line to `/output/entry.txt` when run.
+Entry: Respawn
 
-## Run it
-
-```sh
-python3 main.py
-```
+Bounty: https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92
+Referral: https://make.fun/r/0xe6ftdb
