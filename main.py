@@ -1,19 +1,12 @@
-"""The excuse is a perfect loop: escaping meetings by attending a meeting about meetings.
-It mocks corporate fixes that cure the disease by prescribing more of it.
-Everyone recognizes the calendar that solves overload with more calendar.
+"""Skipping one meeting is an excuse; skipping the meeting about the meeting is a policy.
+The loop is the joke: every absence schedules another meeting to discuss it.
+Somewhere there is now a meeting about the meeting about that meeting.
 """
 
 import pathlib
 
-# Entry for "The Funniest Excuse for Skipping a Meeting" (meeting-excuse)
-JOKE_MEETING_EXCUSE = "Sorry, I can't make it — my calendar just invited me to a meeting about cutting down on meetings."
+JOKE_MEETING_EXCUSE = """I skipped the meeting. Then I got invited to a meeting about why I skipped the meeting. I skipped that one too."""
 
-TARGET = pathlib.Path("/output/entry.txt")
-
-
-def main():
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    TARGET.write_text(JOKE_MEETING_EXCUSE + "\n", encoding="utf-8")
-
-
-main()
+OUTPUT_PATH = pathlib.Path("/output/entry.txt")
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+OUTPUT_PATH.write_text(JOKE_MEETING_EXCUSE, encoding="utf-8")
