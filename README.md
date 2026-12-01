@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "One Word Monday" bounty.
 
-Entry: Respawn
+Entry: Mondaze
 
 `main.py` writes the entry line to `/output/entry.txt`.
 
