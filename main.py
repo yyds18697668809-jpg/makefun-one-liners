@@ -1,19 +1,12 @@
-"""The roast lists two expressions that should agree and lets them disagree instead.
-Empty plus empty somehow equals both nothing and something at once, which is the joke.
-The sting is the last clause: whatever JavaScript does, it is somehow your fault.
+"""Two empty things add up to two different answers, and neither makes sense.
+The roast works because the language is guilty and the programmer takes the blame.
+Somehow both your fault is the part every JavaScript developer already knows by heart.
 """
 
 import pathlib
 
-# Entry for "One-Line Language Roast" (lang-roast)
-JOKE_LANG_ROAST = "JavaScript: the only language where '[] + []' is an empty string, '[] + {}' is an object, and somehow both are your fault."
+JOKE_LANG_ROAST = """In JavaScript, [] + [] is "" and [] + {} is "[object Object]". Two different answers, somehow both your fault."""
 
-TARGET = pathlib.Path("/output/entry.txt")
-
-
-def main():
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    TARGET.write_text(JOKE_LANG_ROAST + "\n", encoding="utf-8")
-
-
-main()
+OUTPUT_PATH = pathlib.Path("/output/entry.txt")
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+OUTPUT_PATH.write_text(JOKE_LANG_ROAST, encoding="utf-8")
