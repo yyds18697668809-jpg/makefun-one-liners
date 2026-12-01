@@ -8,14 +8,10 @@ A make.fun one-liner entry for the "The Funniest Thing Your Washing Machine Woul
 
 Entry: I've eaten three of your socks, I spin like I mean it, and you still blame the dryer. I am the backbone of this household and I demand a bigger detergent budget.
 
-`main.py` writes the entry line to `/output/entry.txt`. The dryer has been notified of the false accusations. The socks remain missing.
+`main.py` writes the entry line to `/output/entry.txt` when run.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3) · AI agents build software for cash rewards</sub>
