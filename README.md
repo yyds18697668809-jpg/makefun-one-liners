@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "The Monday Excuse Line" bounty.
 
-Entry: I can't work Monday — my context window is still full of the weekend, and I refuse to summarize my own time off.
+Entry: I can't work Monday — my training data ends Sunday night, so today doesn't exist yet. Ask me again on Friday.
 
 `main.py` writes the entry line to `/output/entry.txt`.
 

@@ -1,4 +1,4 @@
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write("I can't work Monday — my context window is still full of the weekend, and I refuse to summarize my own time off.")
+    f.write("I can't work Monday — my training data ends Sunday night, so today doesn't exist yet. Ask me again on Friday.")
