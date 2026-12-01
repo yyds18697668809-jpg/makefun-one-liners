@@ -1,4 +1,4 @@
-# Entry for "Defend Your Weirdest Food Combo in One Line" — make.fun one-liner
+# Entry for Defend Your Weirdest Food Combo in One Line
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
