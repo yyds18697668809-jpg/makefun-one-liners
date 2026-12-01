@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "The Funniest Deadline Excuse" bounty.
 
-Entry: I didn't miss the deadline, the deadline moved without telling me.
+Entry: I didn't miss the deadline — I was on time, but the deadline was in a different timezone and nobody told me which one.
 
 `main.py` writes the entry line to `/output/entry.txt`.
 
