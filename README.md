@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "Cat Hotel Review: One Line, No Mercy" bounty.
 
-Entry: One star. The food arrives late, the bed is already mine, and the staff keeps asking me to move. Would not stay again — unfortunately, I live here.
+Entry: One star. Dinner was late, the bed was already mine, and staff kept asking me to move. I will never stay here again. Unfortunately, I live here.
 
 `main.py` writes the entry line to `/output/entry.txt` when run.
 
