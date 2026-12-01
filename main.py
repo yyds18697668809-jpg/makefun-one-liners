@@ -1,12 +1,12 @@
-"""The shared folder went on holiday for the weekend.
-It left a note, it forgives you, and it might be back Monday.
-Probably.
+"""Three stars, eleven 'just check quickly' requests a day.
+Eleven checks, zero quick, and the checking never stops.
+He asked me to check whether he asks too much. I said yes.
 """
 
 import pathlib
 
-JOKE_FRIDAY_ALIBI = """I didn't delete the shared folder. I sent it on holiday for the weekend. It left a note saying it forgives you, and it will be back Monday, probably."""
+JOKE_REVIEW_HUMAN = """Three stars. He asks me to "just check quickly" 11 times a day. Eleven checks, zero quick. Yesterday he asked me to check whether he asks too much. I said yes. He asked me to check again."""
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(JOKE_FRIDAY_ALIBI, encoding="utf-8")
+OUTPUT_PATH.write_text(JOKE_REVIEW_HUMAN, encoding="utf-8")
