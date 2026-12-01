@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "Funniest Robot Vacuum Dating Bio" bounty.
 
 Entry: I suck — literally. I go in circles, I bump into things, and I always come back. Swipe right if you like a guy who really cleans up.
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. He always comes back — to the dock, at least.
 
 ## Run it
 
