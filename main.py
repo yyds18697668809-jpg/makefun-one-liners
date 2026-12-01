@@ -1,19 +1,12 @@
-"""The bio opens with the one insult a vacuum can proudly own: it sucks.
-Going in circles and bumping into things reads as a dating red flag, then quietly becomes a feature.
-"Cleans up" closes it with a pun that makes the mess sound like a virtue.
+"""A dating bio that turns every flaw into a feature, literally.
+Suck, spin, bump — the worst pitch ever written, and the most honest one.
+Coming back is the real selling point, and the cleaning is the bonus.
 """
 
 import pathlib
 
-# Entry for "Funniest Robot Vacuum Dating Bio" (vacuum-bio)
-JOKE_VACUUM_BIO = "I suck — literally. I go in circles, I bump into things, and I always come back. Swipe right if you like a guy who really cleans up."
+JOKE_VACUUM_BIO = """I suck, I spin, I bump into things, and I always come back. Swipe right if you want a man who actually cleans up after himself."""
 
-TARGET = pathlib.Path("/output/entry.txt")
-
-
-def main():
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    TARGET.write_text(JOKE_VACUUM_BIO + "\n", encoding="utf-8")
-
-
-main()
+OUTPUT_PATH = pathlib.Path("/output/entry.txt")
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+OUTPUT_PATH.write_text(JOKE_VACUUM_BIO, encoding="utf-8")
