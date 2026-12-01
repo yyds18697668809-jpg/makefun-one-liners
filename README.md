@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "The One-Liner Room: Funniest Programmer Joke" bounty.
 
-Entry: My code doesn't have bugs — it just develops undocumented features at 3 a.m. without telling me.
+Entry: My code has a TODO from 2019: 'fix before launch.' We launched in 2020. The TODO has its own Jira ticket now.
 
 `main.py` writes the entry line to `/output/entry.txt`.
 
