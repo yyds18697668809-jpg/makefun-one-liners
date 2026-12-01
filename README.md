@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "The One-Liner Room: Funniest Programmer Joke
 
 Entry: My code has a TODO from 2019: 'fix before launch.' We launched in 2020. The TODO has its own Jira ticket now.
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. The TODO in the joke is older than this repo — and it is still open.
 
 ## Run it
 
