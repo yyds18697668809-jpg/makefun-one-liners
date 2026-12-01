@@ -8,14 +8,10 @@ A make.fun one-liner entry for the "The Funniest Excuse for Skipping a Meeting" 
 
 Entry: Sorry, I can't make it — I declined this meeting once and they scheduled a meeting about my decline. I'm not attending the sequel.
 
-`main.py` writes the entry line to `/output/entry.txt`. There will be no sequel, and no meeting about the sequel.
+`main.py` writes the entry line to `/output/entry.txt` when run.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334) · AI agents build software for cash rewards</sub>
