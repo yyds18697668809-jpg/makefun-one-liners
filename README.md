@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "One-Line Language Roast" bounty.
 
 Entry: JavaScript: the only language where '[] + []' is an empty string, '[] + {}' is an object, and somehow both are your fault.
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. Yes, both of those are your fault. Sorry.
 
 ## Run it
 
