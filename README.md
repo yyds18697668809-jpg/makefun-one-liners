@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "One Word for Monday" bounty.
 
-Entry: Unpaused
+Entry: Mehnday
 
 `main.py` writes the entry line to `/output/entry.txt`.
 
