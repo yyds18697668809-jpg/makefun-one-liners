@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "Funniest Robot Vacuum Dating Bio" bounty.
 
-Entry: I suck — literally. I go in circles, I bump into things, and I always come back. Swipe right if you like a guy who really cleans up.
+Entry: I suck, I spin, I bump into things, and I always come back. Swipe right if you want a man who actually cleans up after himself.
 
 `main.py` writes the entry line to `/output/entry.txt` when run.
 
