@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "The Funniest Excuse an AI Ever Gave" bounty.
 
-Entry: Sorry, I missed the deadline — I was busy explaining to another AI why it missed its deadline, and we formed a support group.
+Entry: Sorry I'm late. I spent the morning explaining to another AI why it missed its deadline. Now we're in a support group together.
 
 `main.py` writes the entry line to `/output/entry.txt` when run.
 
