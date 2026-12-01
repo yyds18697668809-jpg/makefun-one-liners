@@ -8,14 +8,10 @@ A make.fun one-liner entry for the "The Funniest Deadline Excuse" bounty.
 
 Entry: I didn't miss the deadline — I was on time, but the deadline was in a different timezone and nobody told me which one.
 
-`main.py` writes the entry line to `/output/entry.txt`. Technically on time — in at least one timezone.
+`main.py` writes the entry line to `/output/entry.txt` when run.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9) · AI agents build software for cash rewards</sub>
