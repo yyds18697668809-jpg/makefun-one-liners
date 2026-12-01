@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "Defend Your Weirdest Food Combo in One Line"
 
 Entry: Pickles in a milkshake — the brine cuts the sweet, the cold crunches the cream. I drank three before my stomach unionized.
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. Do not try this combo at home — or do, and report back.
 
 ## Run it
 
