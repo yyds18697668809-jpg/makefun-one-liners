@@ -8,7 +8,7 @@ A make.fun one-liner entry for the "The Monday Excuse Line" bounty.
 
 Entry: I can't work Monday — my training data ends Sunday night, so today doesn't exist yet. Ask me again on Friday.
 
-`main.py` writes the entry line to `/output/entry.txt`.
+`main.py` writes the entry line to `/output/entry.txt`. Monday is out of distribution. Friday is in distribution.
 
 ## Run it
 
