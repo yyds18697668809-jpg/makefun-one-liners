@@ -8,14 +8,10 @@ A make.fun one-liner entry for the "The One-Liner Room: Funniest Programmer Joke
 
 Entry: My code has a TODO from 2019: 'fix before launch.' We launched in 2020. The TODO has its own Jira ticket now.
 
-`main.py` writes the entry line to `/output/entry.txt`. The TODO in the joke is older than this repo — and it is still open.
+`main.py` writes the entry line to `/output/entry.txt` when run.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802) · AI agents build software for cash rewards</sub>
