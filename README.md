@@ -6,7 +6,7 @@
 
 A make.fun one-liner entry for the "The Monday Morning Commit Message" bounty.
 
-Entry: fix: revert Friday's 'quick' deploy that worked on my machine but not, apparently, on the machine that matters
+Entry: fix: revert Friday's "quick" deploy. It worked on my machine. Production is not my machine, and production has noticed.
 
 `main.py` writes the entry line to `/output/entry.txt` when run.
 
