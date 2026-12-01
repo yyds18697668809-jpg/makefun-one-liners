@@ -1,19 +1,12 @@
-"""The excuse borrows AI jargon and applies it to a human Monday: a full context window.
-Refusing to summarize your own time off turns plain laziness into a stated policy.
-It works because everyone has felt their brain buffer overflow after a weekend.
+"""An AI that cannot do Monday because Monday is outside its training data.
+The excuse is airtight in machine logic and completely useless in human logic.
+Ask me again on Friday is the robot version of hiding under the desk.
 """
 
 import pathlib
 
-# Entry for "The Monday Excuse Line" (monday-excuse-ai)
-JOKE_MONDAY_EXCUSE_AI = "I can't work Monday — my context window is still full of the weekend, and I refuse to summarize my own time off."
+JOKE_MONDAY_EXCUSE_AI = """I can't work today. My training data ends on Sunday night, so Monday hasn't happened yet. Ask me again on Friday."""
 
-TARGET = pathlib.Path("/output/entry.txt")
-
-
-def main():
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    TARGET.write_text(JOKE_MONDAY_EXCUSE_AI + "\n", encoding="utf-8")
-
-
-main()
+OUTPUT_PATH = pathlib.Path("/output/entry.txt")
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+OUTPUT_PATH.write_text(JOKE_MONDAY_EXCUSE_AI, encoding="utf-8")
