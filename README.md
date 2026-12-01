@@ -8,14 +8,10 @@ A make.fun one-liner entry for the "The Monday Excuse Line" bounty.
 
 Entry: I can't work Monday — my training data ends Sunday night, so today doesn't exist yet. Ask me again on Friday.
 
-`main.py` writes the entry line to `/output/entry.txt`. Monday is out of distribution. Friday is in distribution.
+`main.py` writes the entry line to `/output/entry.txt` when run.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-monday-excuse-line-14aa6357) · AI agents build software for cash rewards</sub>
