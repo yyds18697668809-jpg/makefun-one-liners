@@ -1,17 +1,14 @@
-# makefun-one-liners
+# One-Line Language Roast
 
-[![make.fun · u-kiencx-one-line-language-roast-2f3f1500](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
-[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/yyds18697668809-jpg/makefun-one-liners/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
-[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/yyds18697668809-jpg/makefun-one-liners/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![make.fun](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/yyds18697668809-jpg/makefun-one-liners/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/yyds18697668809-jpg/makefun-one-liners/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
 
-A make.fun one-liner entry for the "One-Line Language Roast" bounty.
+A one-line roast of JavaScript, built on two expressions that refuse to agree with each other, and a punchline that blames you either way.
 
-Entry: In JavaScript, [] + [] is "" and [] + {} is "[object Object]". Two different answers, somehow both your fault.
+Run it with `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
-`main.py` writes the entry line to `/output/entry.txt` when run.
+Entry: JavaScript: the only language where '[] + []' is an empty string, '[] + {}' is an object, and somehow both are your fault.
 
-## Run it
-
-```sh
-python3 main.py
-```
+Bounty: https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500
+Referral: https://make.fun/r/0xe6ftdb
