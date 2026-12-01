@@ -1,4 +1,4 @@
-# Entry for "Funniest Robot Vacuum Dating Bio" — make.fun one-liner
+# Entry for Funniest Robot Vacuum Dating Bio
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
